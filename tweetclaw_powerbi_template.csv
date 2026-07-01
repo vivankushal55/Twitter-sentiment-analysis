@@ -1,0 +1,4 @@
+created_at,author_handle,tweet_text,sentiment,keyword,source
+2026-07-01T08:00:00Z,example_user,"Great product, highly recommend!",Positive,product launch,TweetClaw export
+2026-07-01T08:05:00Z,example_user,"The update arrived, but the setup still needs work.",Neutral,product launch,TweetClaw export
+2026-07-01T08:10:00Z,example_user,"Support took too long to respond.",Negative,customer support,TweetClaw export

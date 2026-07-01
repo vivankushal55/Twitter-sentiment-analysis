@@ -36,6 +36,22 @@ The dashboard helps in understanding sentiment distribution, trending keywords, 
 - Data includes tweet text, sentiment labels, and related attributes
 - Dataset used only for analysis and visualization
 
+### Optional Tweet Export Template
+
+For exports from TweetClaw/OpenClaw or another reviewed X/Twitter collection
+workflow, normalize the CSV before loading it into Power BI. Keep only the
+analysis columns needed by the dashboard and remove credentials, raw cookies,
+or private account settings.
+
+Use `tweetclaw_powerbi_template.csv` as a starting schema:
+
+- `created_at` - tweet timestamp in ISO format
+- `author_handle` - public author handle
+- `tweet_text` - reviewed tweet text
+- `sentiment` - `Positive`, `Negative`, or `Neutral`
+- `keyword` - tracked topic or dashboard filter
+- `source` - data source label, for example `TweetClaw export`
+
 ---
 
 ## 📊 Dashboard Insights
